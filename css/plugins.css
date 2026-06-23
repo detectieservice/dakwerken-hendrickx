@@ -1,0 +1,42 @@
+/*-----------------------------------------------------------------------------------
+
+    Theme Name: Briksy - Real Estate & Construction HTML Template
+    Description: Real Estate & Construction HTML Template
+    Author: CKT Themes
+    Version: 1.0
+
+-----------------------------------------------------------------------------------*/
+
+/* ----------------------------------------------------------------
+			[ All CSS Plugins & Default Classes File ]
+-----------------------------------------------------------------*/
+
+/* == bootstrap == */
+@import url("plugins/bootstrap.min.css");
+
+/* == animate == */
+@import url("plugins/animate.min.css");
+
+/* == themify font == */
+@import url("plugins/themify-icons.min.css");
+
+/* == magnific-popup == */
+@import url("plugins/magnific-popup.min.css");
+
+/* == owl.carousel == */
+@import url("plugins/owl.carousel.min.css");
+
+/* == owl theme.carousel == */
+@import url("plugins/owl.theme.default.min.css");
+
+/* == odometer theme default == */
+@import url("plugins/odometer-theme-default.min.css");
+
+/* == lightgallery css == */
+@import url("plugins/lightgallery.min.css");
+
+/* == default classes == */
+@import url("plugins/default.min.css");
+
+/* == navigation == */
+@import url("plugins/nav-menu.min.css");
